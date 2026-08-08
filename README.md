@@ -1,4 +1,4 @@
-# Evaluating Protein Language Model Embeddings and Similarity Metrics for Structural Similarity in the Twilight Zone
+# Evaluating Protein Language Model Embeddings and Similarity Metrics for Alignment-Free Structural Similarity in the Twilight Zone
 BioRxiv: https://doi.org/10.64898/2026.07.31.742099
 
 ---
